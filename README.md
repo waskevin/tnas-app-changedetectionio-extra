@@ -6,7 +6,7 @@
 - Docker 镜像：`dgtlmoon/changedetection.io:0.71.1`
 - 许可证：Apache-2.0
 - 目标架构：`linux/amd64`、`linux/arm64`
-- 建议双架构 App ID：`changedetectionio-extra-x86_64`、`changedetectionio-extra-aarch64`
+- 双架构 App ID：`changedetectionio-extra-tnas`（x86_64）、`changedetectionio-extra-tnas-arm64`（aarch64）
 
 ## 运行
 
