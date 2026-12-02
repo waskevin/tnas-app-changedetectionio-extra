@@ -1,0 +1,10 @@
+services:
+  app:
+    image: dgtlmoon/changedetection.io:0.71.1
+    restart: unless-stopped
+    ports:
+      - "35512:5000"
+    volumes:
+      - ./app-data:/datastore
+    security_opt:
+      - no-new-privileges:true

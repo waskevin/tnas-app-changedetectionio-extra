@@ -1,0 +1,20 @@
+{
+  "name": "changedetection.io",
+  "slug": "changedetectionio-extra",
+  "submission_status": "offline_only_not_submitted",
+  "app_ids": [
+    "changedetectionio-extra-x86_64",
+    "changedetectionio-extra-aarch64"
+  ],
+  "image": "dgtlmoon/changedetection.io:0.71.1",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/dgtlmoon/changedetection.io",
+  "runtime_evidence": "precheck-screenshots/extra100/changedetectionio/x86_64/runtime.png",
+  "package_status": "not_built",
+  "sha256_status": "not_generated",
+  "github_release_status": "preparation_only"
+}
